@@ -1,6 +1,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25740987.svg)](https://doi.org/10.5281/zenodo.25740987)
 [![Paper](https://img.shields.io/badge/paper-v2.7-blue)](https://doi.org/10.5281/zenodo.25740988)
 [![Version](https://img.shields.io/badge/code-V10.4.3-green)]()
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25778518.svg)](https://doi.org/10.5281/zenodo.25778518)
 
 # subset-sum-primitive-expansion
 
