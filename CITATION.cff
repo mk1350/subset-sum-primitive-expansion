@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "subset-sum-primitive-expansion"
+authors:
+  - family-names: "李"
+    given-names: "涛"
+    orcid: "https://orcid.org/0009-0003-5481-2610"
+version: "V10.4.3"
+date-released: 2026-12-30
+doi: "10.5281/zenodo.25740987"
+preferred-citation:
+  type: article
+  title: "子集和问题的原始展开式派生算法：本征态、锚点替换、对偶恒等式与有效规模 N'"
+  authors:
+    - family-names: "李"
+      given-names: "涛"
+      orcid: "https://orcid.org/0009-0003-5481-2610"
+  doi: "10.5281/zenodo.25740988"
+  year: 2026
