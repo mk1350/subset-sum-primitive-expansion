@@ -13,16 +13,16 @@ Reference implementation for the paper: **子集和问题的原始展开式派�
 
 | 论文位置 | 代码落点 |
 |---|---|
-| §3.7.2 少数派二维分离（α/β） | `secondary_v10_4_3.py` → `_find_self_decomposition` |
-| §5.7.6 PreScan 逆向（双面 AND） | `secondary_v10_4_3.py` → `_prescan_low_branch` |
-| §5.7.7 对偶面与选小面 | `secondary_v10_4_3.py` → `_try_prescan_candidates` |
-| §5.7.5 NVN 递归降维 | `secondary_v10_4_3.py` → `NVNRecursiveSolver` |
-| §5.7.4 锚点替换 | `secondary_v10_4_3.py` → `_search_anchor_replacement` |
-| §4 主次对账架构 | `primary_v8_1.py` |
+| §3.7.2 少数派二维分离（α/β） | `secondary_reconciliation_v10_4_3.py` → `_find_self_decomposition` |
+| §5.7.6 PreScan 逆向（双面 AND） | `secondary_reconciliation_v10_4_3.py` → `_prescan_low_branch` |
+| §5.7.7 对偶面与选小面 | `secondary_reconciliation_v10_4_3.py` → `_try_prescan_candidates` |
+| §5.7.5 NVN 递归降维 | `secondary_reconciliation_v10_4_3.py` → `NVNRecursiveSolver` |
+| §5.7.4 锚点替换 | `secondary_reconciliation_v10_4_3.py` → `_search_anchor_replacement` |
+| §4 主次对账架构 | `primary_reconciliation_v8_1.py` |
 
 ## Quick Start
 
 ```bash
 pip install pandas openpyxl
-python primary_v8_1.py
-python secondary_v10_4_3.py
+python primary_reconciliation_v8_1.py
+python secondary_reconciliation_v10_4_3.py
